@@ -1,0 +1,15 @@
+# Trained Random Forest models
+models/*.joblib
+
+# Local retrieval outputs
+outputs/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Python environment
+.venv/
+
+# PyCharm settings
+.idea/
