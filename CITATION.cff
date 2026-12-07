@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the associated scientific publications when available."
+title: "PACE Gaussian-based phytoplankton pigment retrieval"
+type: software
+authors:
+  - family-names: Costanzo
+    given-names: Margherita
+version: 1.0.0
+repository-code: "https://github.com/margherolla/pace-gaussian-pigment-retrieval"
+license: MIT
