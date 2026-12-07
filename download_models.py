@@ -14,8 +14,8 @@ import shutil
 import sys
 import zipfile
 
-RECORD_ID = '24898555'
-DOI = '10.5281/zenodo.24898555'
+RECORD_ID = '24898556'
+DOI = '10.5281/zenodo.24898556'
 ARCHIVE = 'PACE_RF_models_v1.0.zip'
 MODELS_DIR = Path(__file__).resolve().parent / 'models'
 EXPECTED = tuple(

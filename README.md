@@ -223,10 +223,11 @@ If you use this framework, please cite both the PACE-based retrieval methodology
 - Gaussian-based pigment retrieval publication: under review.
 - Companion code repository: [aph-gaussian-pigment-retrieval](https://github.com/margherolla/aph-gaussian-pigment-retrieval).
 
-- Pre-trained Random Forest model archive: [Zenodo – 10.5281/zenodo.24898555](https://doi.org/10.5281/zenodo.24898555).
+- Pre-trained Random Forest model archive: [Zenodo – 10.5281/zenodo.24898556](https://doi.org/10.5281/zenodo.24898555).
 
 ## 10. Author and license
 
 Margherita Costanzo
 
-Contact information and license will be specified before the public release. The availability of this draft repository does not yet establish redistribution permissions for its code, models or example data.
+The Python source code is released under the MIT License.
+See [LICENSE](LICENSE) for details.
